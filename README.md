@@ -1,4 +1,4 @@
-# 🎨 Real-Time Collaborative Canvas
+# Real-Time Collaborative Canvas
 
 A **multi-user collaborative drawing application** that enables multiple participants to draw together on a shared canvas — in **real-time**, without using any external frameworks or drawing libraries.
 
